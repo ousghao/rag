@@ -1,0 +1,28 @@
+langchain
+langchain-community
+langchain-huggingface
+chromadb
+sentence-transformers
+transformers
+accelerate
+bitsandbytes
+pypdf
+streamlit
+
+# Optional but commonly required (install if missing or using CPU/GPU builds):
+# torch
+# typing-extensions
+langchain
+langchain-community
+langchain-huggingface
+chromadb
+sentence-transformers
+transformers
+accelerate
+bitsandbytes
+pypdf
+streamlit
+
+# Optional but commonly required (install if missing or using CPU/GPU builds):
+# torch
+# typing-extensions

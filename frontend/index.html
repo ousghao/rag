@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>RAG Frontend</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <main>
+      <h1>Course RAG Assistant — Frontend</h1>
+
+      <div class="row">
+        <button id="btn-health">Check Server</button>
+        <button id="btn-load">Load Model</button>
+        <button id="btn-debug">Debug Retriever</button>
+      </div>
+
+      <div id="status" class="status">Server: unknown</div>
+
+      <textarea id="question" placeholder="Enter your question here..."></textarea>
+      <div class="row">
+        <button id="btn-ask">Ask</button>
+        <label><input type="checkbox" id="show-sources" checked> Show sources</label>
+      </div>
+
+      <section id="result">
+        <h2>Answer</h2>
+        <pre id="answer">(no answer yet)</pre>
+        <h3 id="sources-title" style="display:none">Sources</h3>
+        <div id="sources"></div>
+      </section>
+
+      <section id="debug" style="margin-top:18px">
+        <h2>Retriever Debug</h2>
+        <div class="row">
+          <input id="debug-question" placeholder="Question for retriever" style="flex:1;padding:8px;border-radius:6px;border:1px solid #ddd" />
+          <button id="btn-run-debug">Run</button>
+        </div>
+        <div id="debug-results" style="margin-top:10px"></div>
+      </section>
+
+      <footer>
+        <small>API: <code>http://localhost:8000</code> — Frontend served at port 8001</small>
+      </footer>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
